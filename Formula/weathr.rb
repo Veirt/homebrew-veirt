@@ -25,7 +25,7 @@ class Weathr < Formula
   end
 
   def install
-    bin.install File.basename(url) => "weathr"
+    bin.install Dir["weathr-*"].first => "weathr"
   end
 
   test do
